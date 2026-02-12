@@ -1,6 +1,17 @@
 IMPORTANT!!!    =====> YOU HAVE TO GET THE GOOGLE MAP API KEY BEFORE ENABLE THIS MAP 
 
-Add this code html and code base in to your parent component (In Angular platform) after get the clone of angular-google-component folder in to your project folder.
+
+ // app.module.ts
+
+  in this   app.module.ts don't forget to update declarations array 
+
+  @NgModule({
+  declarations: [
+    GoogleMapSearchComponent  // <====== add the name of reusable component make avilable in angular platform
+  ]
+  })
+
+//Add this code html and code base in to your parent component (In Angular platform) after get the clone of angular-google-component folder in to your project folder.
 html
 
 
@@ -33,3 +44,5 @@ ts
   onShapeDrawn(event: { type: string; coordinates: any }) {
     console.log('User drew shape:', event);
   }
+
+
