@@ -1,0 +1,25 @@
+<div class="map-wrapper">
+
+  <!-- TOP SEARCH -->
+  <input #searchInput type="text" placeholder="Search location..." class="search-box" />
+
+
+  <!-- TOOLBAR -->
+  <div class="toolbar">
+    <button (click)="drawHardcodedPolygon()">Polygon</button>
+    <button (click)="drawHardcodedLine()">Line</button>
+    <button (click)="removeSelectedShape()">Remove Selected</button>
+    <button (click)="removeAllShapes()">Remove All</button>
+    <button (click)="toggleStreetView()">
+      {{ streetViewMode ? 'Street View Off' : 'Street View On' }}
+    </button>
+    <button  (click)="goToCurrentLocation()">📍</button>
+
+  </div>
+
+  <!-- MAP -->
+  <div #mapContainer class="map-container"></div>
+
+  <!-- FLOAT BUTTON -->
+
+</div>
